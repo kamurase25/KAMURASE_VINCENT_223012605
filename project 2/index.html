@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>STUDENT REGISTRATION FORM</h2>
+
+<form action="connect.php" method="POST">
+
+<label>First Name</label>
+<input type="text" name="first_name" required><br>
+
+<label>Last Name</label>
+<input type="text" name="last_name" required><br>
+
+<!-- DOB -->
+<label>Date of Birth</label>
+<select name="day" required>
+<option>Day</option>
+<script>
+for(let i=1;i<=31;i++){
+document.write(`<option value="${i}">${i}</option>`);
+}
+</script>
+</select>
+
+<select name="month" required>
+<option>Month</option>
+<script>
+for(let i=1;i<=12;i++){
+document.write(`<option value="${i}">${i}</option>`);
+}
+</script>
+</select>
+
+<select name="year" required>
+<option>Year</option>
+<script>
+for(let i=1980;i<=2026;i++){
+document.write(`<option value="${i}">${i}</option>`);
+}
+</script>
+</select>
+<br>
+
+<label>Email</label>
+<input type="email" name="email"><br>
+
+<label>Mobile</label>
+<input type="text" name="mobile"><br>
+
+<!-- Gender -->
+<label>Gender</label>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<br>
+
+<!-- Address -->
+<label>Address</label>
+<textarea name="address"></textarea><br>
+
+<label>City</label>
+<input type="text" name="city"><br>
+
+<label>Pin Code</label>
+<input type="text" name="pin_code"><br>
+
+<label>State</label>
+<input type="text" name="state"><br>
+
+<!-- Country -->
+<label>Country</label>
+<select name="country">
+<option value="Rwanda">Rwanda</option>
+<option value="India">India</option>
+<option value="USA">USA</option>
+<option value="UK">UK</option>
+<option value="Kenya">Kenya</option>
+<option value="Uganda">Uganda</option>
+<option value="Tanzania">Tanzania</option>
+</select>
+<br>
+
+<!-- HOBBIES -->
+<label>Hobbies</label>
+<input type="checkbox" name="hobbies[]" value="Drawing"> Drawing
+<input type="checkbox" name="hobbies[]" value="Singing"> Singing
+<input type="checkbox" name="hobbies[]" value="Dancing"> Dancing
+<input type="checkbox" name="hobbies[]" value="Sketching"> Sketching
+<input type="checkbox" name="hobbies[]" value="Others"> Others
+<input type="text" name="other_hobby" placeholder="If others specify"><br>
+
+<!-- QUALIFICATION -->
+<h3>Qualification</h3>
+
+<table border="1">
+<thead>
+<tr>
+<th>Exam</th>
+<th>Board</th>
+<th>Percentage</th>
+<th>Year</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Class X</td>
+<td><input type="text" name="x_board"></td>
+<td><input type="text" name="x_percent"></td>
+<td><input type="text" name="x_year"></td>
+</tr>
+
+<tr>
+<td>Class XII</td>
+<td><input type="text" name="xii_board"></td>
+<td><input type="text" name="xii_percent"></td>
+<td><input type="text" name="xii_year"></td>
+</tr>
+
+<tr>
+<td>Graduation</td>
+<td><input type="text" name="grad_board"></td>
+<td><input type="text" name="grad_percent"></td>
+<td><input type="text" name="grad_year"></td>
+</tr>
+
+<tr>
+<td>Masters</td>
+<td><input type="text" name="masters_board"></td>
+<td><input type="text" name="masters_percent"></td>
+<td><input type="text" name="masters_year"></td>
+</tr>
+</tbody>
+</table>
+
+<!-- COURSE -->
+<label>Course</label>
+<input type="radio" name="course" value="BCA"> BCA
+<input type="radio" name="course" value="B.Com"> B.Com
+<input type="radio" name="course" value="B.Sc"> B.Sc
+<input type="radio" name="course" value="B.A"> B.A
+<br><br>
+
+<!-- BUTTONS -->
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>

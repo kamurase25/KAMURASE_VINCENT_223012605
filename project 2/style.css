@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    background: #eee;
+}
+
+form {
+    width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+label {
+    display: inline-block;
+    width: 150px;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    margin-top: 10px;
+}
